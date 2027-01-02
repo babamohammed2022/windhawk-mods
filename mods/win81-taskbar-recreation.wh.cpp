@@ -195,7 +195,7 @@ bar.
 
 - Twelve taskbar skins, including Aero Basic and classic beta styles.
 - Task buttons, previews, Jump Lists, toolbars and a notification area.
-- Windows 7 Aero DWM previews use embedded close-button artwork and DPI-matched X glyphs (96, 120, 144 and 192 DPI).
+- Windows 7 Aero DWM previews use embedded close-button artwork (see Credits) and DPI-matched X glyphs (96, 120, 144 and 192 DPI).
 - Local pinned apps and ordering, without changing Windows pins.
 - Horizontal and vertical layouts, optional secondary taskbars and Aero Peek.
 - Classic flyouts. Right-clicking Start invokes the system Win+X shortcut.
@@ -242,12 +242,10 @@ buttons. Search uses the mod's app-search engine in a light pane inspired by
 the Technical Preview, without trending content. Task View and notifications
 open the corresponding features of the running Windows version. The three
 buttons are available on horizontal bars; notifications require the integrated
-tray and the Action Center button option. The extracted Microsoft artwork
-previously embedded for these three buttons has been removed and replaced by
-procedural vector replicas with similar styling. The earlier vector drawings
-remain as a fallback if the new renderer reports a drawing failure. No original
-Windows button image resources are embedded for these buttons. These replicas
-are not claimed to be pixel-perfect. Other skins retain their existing icons.
+tray and the Action Center button option. These three buttons use an improved
+procedural rendering. The previous, lower-quality drawing is kept as a fallback
+if the new renderer reports a drawing failure. Other skins retain their
+existing icons.
 
 ### Windows 10 skin
 
@@ -313,6 +311,7 @@ Windows 7 Aero Basic and classic Server artwork remain outside the Aero path.
 ## Credits
 
 - **AdmXP8** — Windows 8x Language Flyout, adapted for the language panel.
+- **ac** — Windows 7 Aero preview close-button artwork.
 - RetroBar and ManagedShell contributors (Apache-2.0) — classic colors, texture reference and auto-hide behavior: https://github.com/dremin/RetroBar/blob/master/LICENSE and https://github.com/cairoshell/ManagedShell/blob/master/LICENSE
 - [Win7Taskbar contributors](https://github.com/babamohammed2022/Win7Taskbar) — Aero Basic texture (GPL-3.0-or-later), based on RetroBar; resource revision 3b4d5f408288364e14b01c78287d9c4d08a43fbb.
 - Windows 8.1 Start Screen Recreation and Windows 10 Start Menu Recreation by babamohammed (GPL-3.0-or-later) — menu design, font, frame and monitor placement logic.
